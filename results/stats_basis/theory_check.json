@@ -1,0 +1,43 @@
+{
+  "note": "\u00a74.5 prediction test: \u0394(C2\u2212QDA) vs per-class descriptor non-Gaussianity",
+  "per_dataset": [
+    {
+      "label": "RF 2G",
+      "mean_excess_kurtosis": 3.6914288211245974,
+      "median_excess_kurtosis": 1.3387600536333313,
+      "delta_C2_minus_QDA": 0.07708412817367363
+    },
+    {
+      "label": "RF 5G",
+      "mean_excess_kurtosis": 2.27594824913311,
+      "median_excess_kurtosis": 0.9962954958010444,
+      "delta_C2_minus_QDA": 0.1219831997836331
+    },
+    {
+      "label": "CWRU-10",
+      "mean_excess_kurtosis": 0.28218995968927607,
+      "median_excess_kurtosis": 0.07995068484443224,
+      "delta_C2_minus_QDA": 0.020337788217178028
+    },
+    {
+      "label": "HAR",
+      "mean_excess_kurtosis": 2.6795192958415344,
+      "median_excess_kurtosis": 0.8645959393115858,
+      "delta_C2_minus_QDA": 0.028407199753832123
+    },
+    {
+      "label": "Drilling",
+      "mean_excess_kurtosis": 12.356552393505531,
+      "median_excess_kurtosis": 3.3642286846022587,
+      "delta_C2_minus_QDA": 0.0
+    }
+  ],
+  "spearman_mean": {
+    "rho": -0.3,
+    "p": 0.623837664781073
+  },
+  "spearman_median": {
+    "rho": -0.09999999999999999,
+    "p": 0.8728885715695384
+  }
+}

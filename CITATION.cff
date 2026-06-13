@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "DSGE-Descriptor-Basis-code-supplement: reproduction package for Descriptor-Basis Reconstruction in Kunchenko Space"
+authors:
+  - family-names: Zabolotnii
+    given-names: Serhii V.
+    affiliation: "Cherkasy State Business College, Cherkasy, Ukraine"
+license: MIT
+repository-code: "https://github.com/SZabolotnii/DSGE-Descriptor-Basis-code-supplement"
+preferred-citation:
+  type: article
+  title: "Descriptor-Basis Reconstruction in Kunchenko Space: A Cross-Modal Second-Order Classifier"
+  authors:
+    - family-names: Zabolotnii
+      given-names: Serhii V.
+  year: 2026
+  notes: "Preprint, under review."
