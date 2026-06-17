@@ -5,14 +5,28 @@ Reproduction package for the paper
 > **Descriptor-Basis Reconstruction in Kunchenko Space: A Cross-Modal
 > Second-Order Classifier** — S. V. Zabolotnii, 2026 (preprint).
 
-C2 uses discriminative shape descriptors as the generating-element basis of
-Kunchenko's DSGE (decomposition in a space with a generating element). Per
-class it forms the Tikhonov-regularized centred-correlant matrix `F_c`,
-reduces the per-class reconstruction error to a Mahalanobis quadratic form
-`D²_c`, and feeds the vector of `log D²_c` into a multinomial logistic head.
-The paper characterizes the resulting head-capacity ladder
-(C0 ⊂ C2 ⊂ GAM) under a leakage-safe, equal-budget protocol, with a
-machine-checked (Lean 4 + Mathlib) optimality bound and well-posedness result.
+The method (**DB-MSED** in the paper) uses discriminative shape descriptors as
+the generating-element basis of Kunchenko's DSGE (decomposition in a space with
+a generating element). Per class it forms the Tikhonov-regularized
+centred-correlant matrix `F_c`, reduces the per-class reconstruction error to a
+Mahalanobis quadratic form `D²_c`, and feeds the vector of `log D²_c` into a
+multinomial logistic head. The paper characterizes the resulting head-capacity
+ladder (`argmin` ⊂ DB-MSED ⊂ GAM) under a leakage-safe, equal-budget protocol,
+with a machine-checked (Lean 4 + Mathlib) optimality bound and well-posedness
+result.
+
+### Naming: paper ↔ code
+
+The paper uses descriptive names; the code and result files (`*.json`) retain
+short internal labels for brevity. They map one-to-one:
+
+| Paper name | Code label | What it is |
+|---|---|---|
+| **DB-MSED** | `C2` | flagship: descriptor-basis log-MSED (per-class log-Mahalanobis + logistic head) |
+| **cw** | `C1` | covariance-free / component-wise basis ablation |
+| **argmin** | `C0` | fixed-rule nearest-class baseline (`argmin_c D²_c`) |
+
+(`diag-QDA` below is diagonal QDA, a separate baseline — not `cw`.)
 
 ## Layout
 

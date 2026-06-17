@@ -1,4 +1,7 @@
-# Lean 4 formalization — descriptor-basis Kunchenko classifier (C2) + representation invariance
+# Lean 4 formalization — descriptor-basis Kunchenko classifier (C2 = DB-MSED) + representation invariance
+
+> Naming: the code label `C2` is the paper's **DB-MSED** classifier (`C1`=cw, `C0`=argmin).
+> See the top-level `README.md` for the full paper↔code map.
 
 Machine-checked lemmas backing the theory of two papers. Paper 1 (C2):
 §3.2/§4.5 of `../article1-c2/Spec-Article-Kunchenko-DescriptorBasis.md`. Paper 2 (invariances):
