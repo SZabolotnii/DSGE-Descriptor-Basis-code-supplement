@@ -4,7 +4,6 @@ Reproduction package for the paper
 
 > **Descriptor-Basis Reconstruction in a Space with a Generating Element:
 > A Second-Order Feature Metric for Cross-Domain Measurement Diagnostics**
-> — S. V. Zabolotnii, 2026 (under review).
 
 The object of study (**DB-MSED** in the paper) uses discriminative shape
 descriptors as the generating-element basis of Kunchenko's DSGE (decomposition in
