@@ -2,18 +2,21 @@
 
 Reproduction package for the paper
 
-> **Descriptor-Basis Reconstruction in Kunchenko Space: A Cross-Modal
-> Second-Order Classifier** — S. V. Zabolotnii, 2026 (preprint).
+> **Descriptor-Basis Reconstruction in a Space with a Generating Element:
+> A Second-Order Feature Metric for Cross-Domain Measurement Diagnostics**
+> — S. V. Zabolotnii, 2026 (under review).
 
-The method (**DB-MSED** in the paper) uses discriminative shape descriptors as
-the generating-element basis of Kunchenko's DSGE (decomposition in a space with
-a generating element). Per class it forms the Tikhonov-regularized
-centred-correlant matrix `F_c`, reduces the per-class reconstruction error to a
-Mahalanobis quadratic form `D²_c`, and feeds the vector of `log D²_c` into a
-multinomial logistic head. The paper characterizes the resulting head-capacity
-ladder (`argmin` ⊂ DB-MSED ⊂ GAM) under a leakage-safe, equal-budget protocol,
-with a machine-checked (Lean 4 + Mathlib) optimality bound and well-posedness
-result.
+The object of study (**DB-MSED** in the paper) uses discriminative shape
+descriptors as the generating-element basis of Kunchenko's DSGE (decomposition in
+a space with a generating element). Per class it forms the Tikhonov-regularized
+centred-correlant matrix `F_c`, reduces the per-class reconstruction error
+*exactly* to a Mahalanobis quadratic form `D²_c` (Lemma 4.1), and feeds the vector
+of `log D²_c` into a multinomial logistic head. Measurement uncertainty is
+propagated through that metric in closed form (Sec. 6, Prop. 6.1), which
+identifies the ridge `λ` as an uncertainty floor rather than a tuned parameter.
+The paper also characterizes the head-capacity ladder (`argmin` ⊂ DB-MSED ⊂ GAM)
+under a leakage-safe, equal-budget protocol, with a machine-checked
+(Lean 4 + Mathlib) optimality bound and well-posedness result.
 
 ### Naming: paper ↔ code
 
@@ -33,40 +36,81 @@ short internal labels for brevity. They map one-to-one:
 ```
 experiments/   experiment drivers and feature extraction (see below)
 toolkit/       vendored DSGE toolkit modules (basis, F·K=B solver, splits, bootstrap)
-results/       pinned 15-split JSON artifacts the manuscript tables are built from
+results/       pinned JSON artifacts the manuscript tables are built from
 lean/          Lean 4 development (BayesBound, Wellposed; no `sorry`)
-figures/       generated local manuscript figures (git-ignored PDFs; make_figures.py)
+figures/       generated manuscript figures (git-ignored PDFs; make_figures.py)
 data/          datasets (not committed — see data/README.md)
 ```
 
-Key entry points:
+### Main text
 
 | Script | Produces | Paper artifact |
 |---|---|---|
 | `experiments/stats_basis.py` | `results/stats_basis/stats_basis.json` | canonical-split RF-2G + drilling control |
-| `experiments/stats_basis_cv.py 2G\|5G` | `cv_rf_2g.json`, `cv_rf_5g.json` | Table 1/2 RF rows |
-| `experiments/run_cwru.py` | `cv_cwru.json` | Table 1/2 CWRU row |
-| `experiments/run_har.py` | `cv_har.json` | Table 1/2 HAR row |
-| `experiments/run_drilling.py` | drilling saturated control | Table 1 |
-| `experiments/baseline_pack.py` | (library) C0 / RDA / diag-QDA / GAM head | Table 2 |
-| `experiments/theory_check.py` | `theory_check.json` | §4.3 non-Gaussianity test |
-| `experiments/theory_refine.py` | `theory_refine.json` | §4.3 n_c / d sweeps, Fig. 1 |
-| `experiments/make_figures.py` | `figures/*.pdf` | Figs. 1–2 |
+| `experiments/stats_basis_cv.py 2G\|5G` | `cv_rf_2g.json`, `cv_rf_5g.json` | Tables 2–3, RF rows |
+| `experiments/run_cwru.py` | `cv_cwru.json` | Tables 2–3, CWRU row |
+| `experiments/run_har.py` | `cv_har.json` | Tables 2–3, HAR row |
+| `experiments/run_drilling.py` | drilling saturated control | Table 2 |
+| `experiments/baseline_pack.py` | (library) C0 / RDA / diag-QDA / GAM head | Table 3 |
+| `experiments/theory_check.py` | `theory_check.json` | §5.3 non-Gaussianity test |
+| `experiments/theory_refine.py` | `theory_refine.json` | §5.3 n_c / d sweeps, Fig. 1 |
+| `experiments/make_figures.py` | `figures/*.pdf` | Figs. 1–3 |
 | `experiments/ghosh18_data.py` | `data/ghosh18/*.npz` | downloads the 18 Ghosh benchmarks |
-| `experiments/run_ghosh18.py` | `results/ghosh18/*` | out-of-domain replication (Fig. 3) |
+| `experiments/run_ghosh18.py` | `results/ghosh18/*` | §8.2 out-of-domain replication, Fig. 3 |
+| `experiments/run_ghosh18_descriptor.py` | `results/ghosh18/results_descriptor.json` | §8.2 descriptor pre-stage on the UCR subset |
+
+### Sec. 6 — measurement-uncertainty propagation
+
+| Script | Checks |
+|---|---|
+| `experiments/verify_uncertainty_propagation.py` | Prop. 6.1 identities (5), (6), (7) by Monte Carlo — no datasets needed |
+
+Sec. 6 is analytical: eqs. (5)–(7) are algebraic consequences of the metric's
+definition, so this script is a guard against algebra slips, not an experiment.
+It runs on synthetic positive-definite `F_c` out of the box, and additionally on
+a real `F_c` estimated from the cached descriptor matrices if the revision cache
+has been rebuilt locally. **The manuscript does not report numerical
+`u(log D²_c)` values for the four public datasets**: they ship without the
+input-covariance and calibration information needed to evaluate `U_s`, which
+Sec. 6 and the Limitations state explicitly.
+
+### Appendix D — additional sensitivity analyses
+
+| Script | Produces | Paper artifact |
+|---|---|---|
+| `experiments/rev_cache_matrices.py` | `results/revision_2026-06-12/cache/*.npz` | cached descriptor matrices (needs the datasets; not shipped, ~15 MB) |
+| `experiments/rev_experiments.py` | `results/revision_2026-06-12/R1..R6*.json` | Tables 4–8 and the §8.2 bootstrap CI |
+| `experiments/rev_verify.py` | PASS/FAIL report | re-checks every number the manuscript prints against these artifacts |
+
+| Run | JSON | Paper artifact |
+|---|---|---|
+| R1 λ sweep + Ledoit–Wolf | `R1_lambda_sweep.json` | Table 4 |
+| R2 strong general baselines | `R2_strong_baselines.json` | Table 5 |
+| R3 GAM-knot robustness | `R3_gam_knots.json` | Table 6 |
+| R4 n_c sweep on CWRU-10 | `R4_nc_cwru.json` | Table 7 |
+| R5 Wilson–Hilferty stabilization | `R5_wilson_hilferty.json` | Table 8 |
+| R6 Ghosh18 bootstrap | `R6_ghosh_bootstrap.json` | §8.2 ρ = 0.61, 95 % CI [0.28, 0.77] |
+
+Table 9 (per-dataset Ghosh18 replication) is built from `results/ghosh18/`.
 
 ## Quick start
 
 ```bash
 pip install -r requirements.txt
 
-# Figures from the pinned JSONs (no datasets needed):
-python experiments/make_figures.py
+# No datasets needed:
+python experiments/verify_uncertainty_propagation.py   # Sec. 6 identities
+python experiments/rev_verify.py                       # every manuscript number vs artifacts
+python experiments/make_figures.py                     # figures from the pinned JSONs
 
 # Full reruns require the datasets (see data/README.md), e.g.:
 python experiments/run_cwru.py
 python experiments/run_har.py
 python experiments/stats_basis_cv.py 2G
+
+# Appendix D, in order (the cache build is the expensive step):
+python experiments/rev_cache_matrices.py
+python experiments/rev_experiments.py
 ```
 
 Global seed: `2026`. Splits are leakage-safe (grouped by recording
@@ -77,8 +121,8 @@ bootstrap (`toolkit/verify_dsge.py`).
 ## Lean development
 
 `lean/` contains the formal results (Lean 4 + Mathlib, no `sorry`):
-`bayes_pointwise`, `bayes_expected_optimal` (Theorem A core) and
-`reg_posDef`, `reg_isUnit` (Proposition: well-posedness of `F_c + λI`).
+`bayes_pointwise`, `bayes_expected_optimal` (Theorem 5.1 core) and
+`reg_posDef`, `reg_isUnit` (Proposition 5.2, well-posedness of `F_c + λI`).
 `Invariance.lean` belongs to a companion paper and is included because the
 package imports it. Build with `lake build` using the pinned `lean-toolchain`.
 

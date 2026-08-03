@@ -6,3 +6,6 @@ data/*
 lean/.lake/
 lean/build/
 figures/*.pdf
+
+# Appendix D descriptor caches are rebuildable (rev_cache_matrices.py), ~15 MB
+results/revision_*/cache/

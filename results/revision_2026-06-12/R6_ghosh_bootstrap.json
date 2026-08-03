@@ -1,0 +1,30 @@
+{
+  "n_datasets": 18,
+  "spearman_rho": 0.6119711042311662,
+  "ci95": [
+    0.2764938600720343,
+    0.7735908327570877
+  ],
+  "boot_B": 10000,
+  "frac_positive": 0.9978,
+  "datasets": [
+    "synthetic",
+    "blood",
+    "iris",
+    "biomed",
+    "pima",
+    "vehicle",
+    "italypower",
+    "statlog",
+    "controlchart",
+    "sony1",
+    "trace",
+    "ham",
+    "meat",
+    "earthquakes",
+    "lightning2",
+    "worms2",
+    "colon",
+    "housetwenty"
+  ]
+}
