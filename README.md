@@ -13,6 +13,10 @@ ZeMA/PTB cylinder uncertainty study, the R7–R13 revision runs and the figure
 script, each with its archived output. Everything below describes the code of
 versions 1.0–1.1, which the revision keeps unchanged.
 
+Archived release: [10.5281/zenodo.24861669](https://doi.org/10.5281/zenodo.24861669)
+(v1.2.0). Concept DOI [10.5281/zenodo.24861668](https://doi.org/10.5281/zenodo.24861668)
+always resolves to the latest version.
+
 The object of study (**DB-MSED** in the paper) uses discriminative shape
 descriptors as the generating-element basis of Kunchenko's DSGE (decomposition in
 a space with a generating element). Per class it forms the Tikhonov-regularized
