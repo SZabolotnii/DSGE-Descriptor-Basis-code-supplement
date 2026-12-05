@@ -2,8 +2,16 @@
 
 Reproduction package for the paper
 
-> **Descriptor-Basis Reconstruction in a Space with a Generating Element:
-> A Second-Order Feature Metric for Cross-Domain Measurement Diagnostics**
+> **Propagation of Sensor Noise through Descriptor-Based Mahalanobis Scores
+> for Measurement Diagnostics**
+
+(earlier title: *Generating-Element Basis Reconstruction as a Second-Order
+Feature Metric for Measurement Diagnostics*). Version 1.2.0 adds the December
+2026 revision in [`revision-2026-12/`](revision-2026-12/README.md): the
+training-only CWRU noise pilot, the nested HAR regularization comparison, the
+ZeMA/PTB cylinder uncertainty study, the R7–R13 revision runs and the figure
+script, each with its archived output. Everything below describes the code of
+versions 1.0–1.1, which the revision keeps unchanged.
 
 The object of study (**DB-MSED** in the paper) uses discriminative shape
 descriptors as the generating-element basis of Kunchenko's DSGE (decomposition in

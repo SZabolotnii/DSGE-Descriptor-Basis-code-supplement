@@ -1,15 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below."
-title: "DSGE-Descriptor-Basis-code-supplement: reproduction package for Descriptor-Basis Reconstruction in a Space with a Generating Element"
+title: "DSGE-Descriptor-Basis-code-supplement: reproduction package for Propagation of Sensor Noise through Descriptor-Based Mahalanobis Scores for Measurement Diagnostics"
+version: "1.2.0"
+date-released: "2026-12-05"
 authors:
   - family-names: Zabolotnii
     given-names: Serhii V.
+    orcid: "https://orcid.org/0000-0003-0242-2234"
     affiliation: "Cherkasy State Business College, Cherkasy, Ukraine"
 license: MIT
 repository-code: "https://github.com/SZabolotnii/DSGE-Descriptor-Basis-code-supplement"
 preferred-citation:
   type: article
-  title: "Descriptor-Basis Reconstruction in a Space with a Generating Element: A Second-Order Feature Metric for Cross-Domain Measurement Diagnostics"
+  title: "Propagation of Sensor Noise through Descriptor-Based Mahalanobis Scores for Measurement Diagnostics"
   authors:
     - family-names: Zabolotnii
       given-names: Serhii V.

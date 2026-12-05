@@ -1,0 +1,49 @@
+{
+  "k_budget": 5,
+  "dsge": {
+    "config": {
+      "basis": "patp",
+      "n": 7,
+      "alpha": 1.0,
+      "ridge": 0.01
+    },
+    "kept_feature_indices": [
+      1,
+      6,
+      5,
+      0,
+      10
+    ],
+    "kept_feature_F_scores": [
+      639.2471246332343,
+      461.8411028286342,
+      434.5563447832017,
+      388.7488314299753,
+      295.5138177748803
+    ],
+    "test_accuracy": 0.338833746898263,
+    "test_macro_f1": 0.3389046242996397
+  },
+  "fixed_stat": {
+    "feature_names": [
+      "flatness",
+      "entropy",
+      "centroid",
+      "skewness",
+      "kurtosis"
+    ],
+    "test_accuracy": 0.3109181141439206,
+    "test_macro_f1": 0.2924036026796554
+  },
+  "bootstrap": {
+    "delta": 0.04650102161998426,
+    "p_value": 0.0,
+    "ci_low": 0.03856865321714782,
+    "ci_high": 0.05462306946029557,
+    "significant": true,
+    "metric": "macro_f1",
+    "R": 1000
+  },
+  "verdict": "PASS",
+  "note": "Fair-budget H2 retry: frozen H2-winner DSGE top-5 log-MSED features (selected by training ANOVA F) vs fixed-stat 5 closed-form features. Winner config read from h2.json."
+}

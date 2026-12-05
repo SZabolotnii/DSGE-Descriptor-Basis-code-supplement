@@ -1,0 +1,217 @@
+{
+  "seed": 2026,
+  "n_per_class": 200,
+  "snr_db": 20.0,
+  "bin_width_hz": 78125.0,
+  "chance_accuracy": 0.25,
+  "dsge_basis": "fractional",
+  "chosen_stat_names": [
+    "flatness",
+    "skewness",
+    "entropy",
+    "kurtosis"
+  ],
+  "pca_dim": 20,
+  "sweep": [
+    {
+      "cfo_bins": 0.0,
+      "cfo_hz": 0.0,
+      "n_test_frames": 7440,
+      "dsge": {
+        "accuracy": 0.7961021505376344,
+        "macro_f1": 0.7899379764377676
+      },
+      "fixed_stat": {
+        "accuracy": 0.9577956989247312,
+        "macro_f1": 0.9579182318642053
+      },
+      "position_aware": {
+        "accuracy": 0.4529569892473118,
+        "macro_f1": 0.4527941997430782
+      },
+      "position_raw": {
+        "accuracy": 0.4827956989247312,
+        "macro_f1": 0.48555249529198574
+      }
+    },
+    {
+      "cfo_bins": 0.25,
+      "cfo_hz": 19531.25,
+      "n_test_frames": 7440,
+      "dsge": {
+        "accuracy": 0.7981182795698925,
+        "macro_f1": 0.791950218607285
+      },
+      "fixed_stat": {
+        "accuracy": 0.9591397849462365,
+        "macro_f1": 0.9592513546198552
+      },
+      "position_aware": {
+        "accuracy": 0.45658602150537636,
+        "macro_f1": 0.45605686222227193
+      },
+      "position_raw": {
+        "accuracy": 0.48051075268817206,
+        "macro_f1": 0.48458605408754973
+      }
+    },
+    {
+      "cfo_bins": 0.5,
+      "cfo_hz": 39062.5,
+      "n_test_frames": 7440,
+      "dsge": {
+        "accuracy": 0.8073924731182796,
+        "macro_f1": 0.8012940086455975
+      },
+      "fixed_stat": {
+        "accuracy": 0.9544354838709678,
+        "macro_f1": 0.9546500402687006
+      },
+      "position_aware": {
+        "accuracy": 0.4583333333333333,
+        "macro_f1": 0.4562887314634415
+      },
+      "position_raw": {
+        "accuracy": 0.4717741935483871,
+        "macro_f1": 0.4762020222838689
+      }
+    },
+    {
+      "cfo_bins": 1.0,
+      "cfo_hz": 78125.0,
+      "n_test_frames": 7440,
+      "dsge": {
+        "accuracy": 0.8178763440860215,
+        "macro_f1": 0.8121582375395707
+      },
+      "fixed_stat": {
+        "accuracy": 0.9293010752688172,
+        "macro_f1": 0.928980477382836
+      },
+      "position_aware": {
+        "accuracy": 0.4620967741935484,
+        "macro_f1": 0.45793825090066376
+      },
+      "position_raw": {
+        "accuracy": 0.4661290322580645,
+        "macro_f1": 0.4724316023696623
+      }
+    },
+    {
+      "cfo_bins": 2.0,
+      "cfo_hz": 156250.0,
+      "n_test_frames": 7440,
+      "dsge": {
+        "accuracy": 0.8118279569892473,
+        "macro_f1": 0.8060160770832432
+      },
+      "fixed_stat": {
+        "accuracy": 0.8942204301075268,
+        "macro_f1": 0.8913295787676881
+      },
+      "position_aware": {
+        "accuracy": 0.4717741935483871,
+        "macro_f1": 0.46682335410085746
+      },
+      "position_raw": {
+        "accuracy": 0.431989247311828,
+        "macro_f1": 0.44321786719613876
+      }
+    },
+    {
+      "cfo_bins": 4.0,
+      "cfo_hz": 312500.0,
+      "n_test_frames": 7440,
+      "dsge": {
+        "accuracy": 0.7279569892473118,
+        "macro_f1": 0.7143923745357605
+      },
+      "fixed_stat": {
+        "accuracy": 0.8943548387096775,
+        "macro_f1": 0.8915187770536988
+      },
+      "position_aware": {
+        "accuracy": 0.4852150537634409,
+        "macro_f1": 0.48318492631446724
+      },
+      "position_raw": {
+        "accuracy": 0.28588709677419355,
+        "macro_f1": 0.25791625445355504
+      }
+    },
+    {
+      "cfo_bins": 8.0,
+      "cfo_hz": 625000.0,
+      "n_test_frames": 7440,
+      "dsge": {
+        "accuracy": 0.692741935483871,
+        "macro_f1": 0.6677159189118873
+      },
+      "fixed_stat": {
+        "accuracy": 0.8928763440860215,
+        "macro_f1": 0.8900163243029343
+      },
+      "position_aware": {
+        "accuracy": 0.278494623655914,
+        "macro_f1": 0.25874641442268903
+      },
+      "position_raw": {
+        "accuracy": 0.2530913978494624,
+        "macro_f1": 0.21614522745164977
+      }
+    },
+    {
+      "cfo_bins": 16.0,
+      "cfo_hz": 1250000.0,
+      "n_test_frames": 7440,
+      "dsge": {
+        "accuracy": 0.6948924731182796,
+        "macro_f1": 0.6703588212949065
+      },
+      "fixed_stat": {
+        "accuracy": 0.894758064516129,
+        "macro_f1": 0.8918040740422042
+      },
+      "position_aware": {
+        "accuracy": 0.2522849462365591,
+        "macro_f1": 0.22181091510652182
+      },
+      "position_raw": {
+        "accuracy": 0.2674731182795699,
+        "macro_f1": 0.23053952106074227
+      }
+    }
+  ],
+  "cfo_bins_sweep": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0
+  ],
+  "retention_at_cfo_ge_1bin": {
+    "dsge": 0.9293492752223811,
+    "fixed_stat": 0.9382114427040955,
+    "position_aware": 0.834155500188281,
+    "position_raw": 0.667384263593338
+  },
+  "mean_f1_over_sweep": {
+    "dsge": 0.7567279541320023,
+    "fixed_stat": 0.9206836072877653,
+    "position_aware": 0.40670545678424885,
+    "position_raw": 0.3833238805243941
+  },
+  "h3": {
+    "passed": true,
+    "verdict": "PASS",
+    "note": "DSGE-profile retains \u2265 90% of CFO=0 macro-F1 and position-aware loses substantial accuracy."
+  },
+  "h3_strong": {
+    "passed": false,
+    "verdict": "FAIL",
+    "note": "Both shape-based pipelines (DSGE & fixed-stat) hold up, position-aware degrades \u2014 exact permutation-invariance prediction of the spec."
+  }
+}

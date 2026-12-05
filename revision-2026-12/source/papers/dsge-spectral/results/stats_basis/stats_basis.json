@@ -1,0 +1,94 @@
+{
+  "RF DroneRF 2G": {
+    "label": "RF DroneRF 2G",
+    "n_classes": 11,
+    "n_descriptors": 11,
+    "n_train": 39122,
+    "n_test": 16120,
+    "c1_config": {
+      "kind": "discrete",
+      "basis": "robust",
+      "alpha": null,
+      "n": 3
+    },
+    "macro_f1": {
+      "LR_stats": 0.5033849350240976,
+      "QDA_stats": 0.5094197024158268,
+      "C1_dsge_over_stats": 0.41441084677487267,
+      "C2_kunchenko_mahalanobis": 0.5850156484474452
+    },
+    "C1_vs_LR": {
+      "delta": -0.08897408824922498,
+      "p": 0.0,
+      "ci": [
+        -0.09734323363668256,
+        -0.08087772806460293
+      ],
+      "sig": false
+    },
+    "C2_vs_LR": {
+      "delta": 0.0816307134233476,
+      "p": 0.0,
+      "ci": [
+        0.07511551861149271,
+        0.08887426401300347
+      ],
+      "sig": true
+    },
+    "C2_vs_QDA": {
+      "delta": 0.07559594603161846,
+      "p": 0.0,
+      "ci": [
+        0.06900082998954128,
+        0.08248222502187315
+      ],
+      "sig": true
+    }
+  },
+  "Drilling Volve-vs-FORGE": {
+    "label": "Drilling Volve-vs-FORGE",
+    "n_classes": 2,
+    "n_descriptors": 33,
+    "n_train": 450,
+    "n_test": 200,
+    "c1_config": {
+      "kind": "patp",
+      "basis": "patp",
+      "alpha": 0.5,
+      "n": 3
+    },
+    "macro_f1": {
+      "LR_stats": 0.9816933638443937,
+      "QDA_stats": 0.9754631333578703,
+      "C1_dsge_over_stats": 0.7653333333333333,
+      "C2_kunchenko_mahalanobis": 0.9754631333578703
+    },
+    "C1_vs_LR": {
+      "delta": -0.21636003051106034,
+      "p": 0.0,
+      "ci": [
+        -0.2846346065974933,
+        -0.15384059942279804
+      ],
+      "sig": false
+    },
+    "C2_vs_LR": {
+      "delta": -0.00623023048652338,
+      "p": 0.652,
+      "ci": [
+        -0.03374292354362344,
+        0.022026306345266776
+      ],
+      "sig": false
+    },
+    "C2_vs_QDA": {
+      "delta": 0.0,
+      "p": 1.198,
+      "ci": [
+        -0.025329952796503737,
+        0.022907652915309745
+      ],
+      "sig": false
+    }
+  }
+}

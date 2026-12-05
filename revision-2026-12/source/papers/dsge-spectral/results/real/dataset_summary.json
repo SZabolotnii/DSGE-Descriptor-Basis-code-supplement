@@ -1,0 +1,135 @@
+{
+  "n_classes": 11,
+  "class_names": [
+    "DJI_inspire_2",
+    "DJI_matrice_100",
+    "DJI_matrice_210",
+    "DJI_mavic_mini",
+    "DJI_mavic_pro",
+    "DJI_phantom_4",
+    "DJI_phantom_4_pro_plus",
+    "Parrot_disco",
+    "Parrot_mambo_control",
+    "Parrot_mambo_video",
+    "Yuneec_typhoon_h"
+  ],
+  "per_class_kept": {
+    "0": 5022,
+    "1": 5022,
+    "2": 5022,
+    "3": 5022,
+    "4": 5022,
+    "5": 5022,
+    "6": 5022,
+    "7": 5022,
+    "8": 5022,
+    "9": 5022,
+    "10": 5022
+  },
+  "meta": [
+    {
+      "file": "DJI_inspire_2_2G.bin",
+      "class_label": "DJI_inspire_2",
+      "class_id": 0,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "DJI_matrice_100_2G.bin",
+      "class_label": "DJI_matrice_100",
+      "class_id": 1,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "DJI_matrice_210_2G.bin",
+      "class_label": "DJI_matrice_210",
+      "class_id": 2,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "DJI_mavic_mini_2G.bin",
+      "class_label": "DJI_mavic_mini",
+      "class_id": 3,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "DJI_mavic_pro_2G.bin",
+      "class_label": "DJI_mavic_pro",
+      "class_id": 4,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "DJI_phantom_4_2G.bin",
+      "class_label": "DJI_phantom_4",
+      "class_id": 5,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "DJI_phantom_4_pro_plus_2G.bin",
+      "class_label": "DJI_phantom_4_pro_plus",
+      "class_id": 6,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "Parrot_disco_2G.bin",
+      "class_label": "Parrot_disco",
+      "class_id": 7,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "Parrot_mambo_control_2G.bin",
+      "class_label": "Parrot_mambo_control",
+      "class_id": 8,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "Parrot_mambo_video_2G.bin",
+      "class_label": "Parrot_mambo_video",
+      "class_id": 9,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "Yuneec_typhoon_h_2G_1of2.bin",
+      "class_label": "Yuneec_typhoon_h",
+      "class_id": 10,
+      "kept_frames": 5022,
+      "drawn_windows": 162,
+      "n_complex": 120000000
+    },
+    {
+      "file": "Yuneec_typhoon_h_2G_2of2.bin",
+      "class_label": "Yuneec_typhoon_h",
+      "class_id": 10,
+      "kept_frames": 0,
+      "drawn_windows": 0,
+      "skipped_reason": "cap reached"
+    }
+  ],
+  "fs": 120000000.0,
+  "n_fft": 256,
+  "hop": 128,
+  "win_samples": 4096,
+  "n_time_blocks": 20,
+  "energy_std_thresh": 0.8,
+  "seed": 2026,
+  "n_frames": 55242
+}

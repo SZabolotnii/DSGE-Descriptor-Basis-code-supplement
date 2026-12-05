@@ -1,0 +1,172 @@
+{
+  "bin_width_hz": 468750.0,
+  "chance_accuracy": 0.09090909090909091,
+  "winner": {
+    "kind": "patp",
+    "basis": "patp",
+    "n": 7,
+    "alpha": 1.0,
+    "val_macro_f1": 0.29553093420400095,
+    "macro_f1": 0.4033887589801326,
+    "accuracy": 0.3878411910669975
+  },
+  "chosen_stats": [
+    "flatness",
+    "skewness",
+    "centroid",
+    "entropy",
+    "kurtosis"
+  ],
+  "sweep": [
+    {
+      "cfo_bins": 0.0,
+      "cfo_hz": 0.0,
+      "n_test_frames": 17050,
+      "dsge": {
+        "accuracy": 0.4324926686217009,
+        "macro_f1": 0.43070669054859323
+      },
+      "fixed_stat": {
+        "accuracy": 0.3395894428152493,
+        "macro_f1": 0.3141848126959612
+      },
+      "position_raw": {
+        "accuracy": 0.547624633431085,
+        "macro_f1": 0.5644794291585984
+      }
+    },
+    {
+      "cfo_bins": 0.25,
+      "cfo_hz": 117187.5,
+      "n_test_frames": 17050,
+      "dsge": {
+        "accuracy": 0.4324926686217009,
+        "macro_f1": 0.4310289214093757
+      },
+      "fixed_stat": {
+        "accuracy": 0.34117302052785925,
+        "macro_f1": 0.31462927349938763
+      },
+      "position_raw": {
+        "accuracy": 0.5407624633431085,
+        "macro_f1": 0.5576369294929446
+      }
+    },
+    {
+      "cfo_bins": 0.5,
+      "cfo_hz": 234375.0,
+      "n_test_frames": 17050,
+      "dsge": {
+        "accuracy": 0.43747800586510266,
+        "macro_f1": 0.43670847755606607
+      },
+      "fixed_stat": {
+        "accuracy": 0.3449266862170088,
+        "macro_f1": 0.3186463920061658
+      },
+      "position_raw": {
+        "accuracy": 0.5341935483870968,
+        "macro_f1": 0.5504049203976034
+      }
+    },
+    {
+      "cfo_bins": 1.0,
+      "cfo_hz": 468750.0,
+      "n_test_frames": 17050,
+      "dsge": {
+        "accuracy": 0.4222873900293255,
+        "macro_f1": 0.4217672280723932
+      },
+      "fixed_stat": {
+        "accuracy": 0.3432258064516129,
+        "macro_f1": 0.31531469224965086
+      },
+      "position_raw": {
+        "accuracy": 0.5304398826979472,
+        "macro_f1": 0.5466011610052735
+      }
+    },
+    {
+      "cfo_bins": 2.0,
+      "cfo_hz": 937500.0,
+      "n_test_frames": 17050,
+      "dsge": {
+        "accuracy": 0.3849266862170088,
+        "macro_f1": 0.3848529694499723
+      },
+      "fixed_stat": {
+        "accuracy": 0.33982404692082113,
+        "macro_f1": 0.31009110312288685
+      },
+      "position_raw": {
+        "accuracy": 0.4564222873900293,
+        "macro_f1": 0.4540129382873349
+      }
+    },
+    {
+      "cfo_bins": 4.0,
+      "cfo_hz": 1875000.0,
+      "n_test_frames": 17050,
+      "dsge": {
+        "accuracy": 0.30932551319648094,
+        "macro_f1": 0.3073700338270398
+      },
+      "fixed_stat": {
+        "accuracy": 0.3368328445747801,
+        "macro_f1": 0.3054421007548563
+      },
+      "position_raw": {
+        "accuracy": 0.36639296187683285,
+        "macro_f1": 0.3622781959116153
+      }
+    },
+    {
+      "cfo_bins": 8.0,
+      "cfo_hz": 3750000.0,
+      "n_test_frames": 17050,
+      "dsge": {
+        "accuracy": 0.3109677419354839,
+        "macro_f1": 0.3003766160055004
+      },
+      "fixed_stat": {
+        "accuracy": 0.3313782991202346,
+        "macro_f1": 0.2961770471011834
+      },
+      "position_raw": {
+        "accuracy": 0.22651026392961876,
+        "macro_f1": 0.2041356432588918
+      }
+    },
+    {
+      "cfo_bins": 16.0,
+      "cfo_hz": 7500000.0,
+      "n_test_frames": 17050,
+      "dsge": {
+        "accuracy": 0.19090909090909092,
+        "macro_f1": 0.1710554758099344
+      },
+      "fixed_stat": {
+        "accuracy": 0.3279178885630499,
+        "macro_f1": 0.28940518453318054
+      },
+      "position_raw": {
+        "accuracy": 0.15806451612903225,
+        "macro_f1": 0.13926383823559452
+      }
+    }
+  ],
+  "retention": {
+    "dsge": 0.7361958186186892,
+    "fixed_stat": 0.9653109039546208,
+    "position_raw": 0.6045541036781709
+  },
+  "mean_f1": {
+    "dsge": 0.3604833015848594,
+    "fixed_stat": 0.3079863257454091,
+    "position_raw": 0.4223516319684821
+  },
+  "h3": {
+    "passed": false,
+    "verdict": "FAIL"
+  }
+}

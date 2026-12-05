@@ -1,0 +1,59 @@
+{
+  "note": "Definitive equal-budget H2: DSGE (intrinsic n_classes feats) vs fixed-stat extended to 11 permutation-invariant shape descriptors.",
+  "dsge_config": {
+    "basis": "patp",
+    "n": 7,
+    "alpha": 1.0,
+    "ridge": 0.01
+  },
+  "n_features": {
+    "dsge": 11,
+    "fixed_stat": 11
+  },
+  "extended_stat_names": [
+    "flatness",
+    "entropy",
+    "centroid",
+    "skewness",
+    "kurtosis",
+    "crest",
+    "p05",
+    "p50",
+    "p95",
+    "iqr",
+    "top_decile_gap"
+  ],
+  "dsge": {
+    "test_macro_f1": 0.4033887589801326,
+    "test_accuracy": 0.3878411910669975
+  },
+  "fixed_stat": {
+    "test_macro_f1": 0.5033849350240976,
+    "test_accuracy": 0.4857940446650124
+  },
+  "bootstrap": {
+    "delta": -0.09999617604396505,
+    "p_value": 0.0,
+    "ci_low": -0.10811685676852036,
+    "ci_high": -0.09104858101651009,
+    "significant": false,
+    "metric": "macro_f1",
+    "R": 1000
+  },
+  "verdict": "FAIL",
+  "h4star_strong": {
+    "note": "DSGE + 11-dim fixed-stat + PCA(20) vs 11-dim fixed-stat + PCA(20). Does DSGE add anything on the strongest non-DSGE pipeline?",
+    "baseline_macro_f1": 0.5894747824611604,
+    "full_macro_f1": 0.593305770873333,
+    "bootstrap": {
+      "delta": 0.0038309884121726645,
+      "p_value": 0.01,
+      "ci_low": 0.0007445045973045239,
+      "ci_high": 0.006942526927870935,
+      "significant": true,
+      "metric": "macro_f1",
+      "R": 1000
+    },
+    "verdict": "PASS"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "seed": 2026,
+  "n_frames_train": 26040,
+  "n_frames_test": 11160,
+  "leakage_audit": {
+    "n_train_samples": 26040,
+    "n_test_samples": 11160,
+    "sample_overlap": 0,
+    "groups": {
+      "n_train_unique": 840,
+      "n_test_unique": 360,
+      "leakage": 0,
+      "overlapping": []
+    }
+  },
+  "dsge": {
+    "basis_grid": [
+      {
+        "basis": "polynomial",
+        "val_macro_f1": 0.6969528728320027,
+        "test_accuracy": 0.7185483870967742,
+        "test_macro_f1": 0.705278487740423,
+        "macro_f1": 0.705278487740423,
+        "feature_dim": 4,
+        "max_cond_F": 68256.10449430662
+      },
+      {
+        "basis": "fractional",
+        "val_macro_f1": 0.8065214534514109,
+        "test_accuracy": 0.8114695340501792,
+        "test_macro_f1": 0.807161099484623,
+        "macro_f1": 0.807161099484623,
+        "feature_dim": 4,
+        "max_cond_F": 235.3057823411615
+      },
+      {
+        "basis": "trigonometric",
+        "val_macro_f1": 0.744830896358156,
+        "test_accuracy": 0.7564516129032258,
+        "test_macro_f1": 0.7493286074920853,
+        "macro_f1": 0.7493286074920853,
+        "feature_dim": 4,
+        "max_cond_F": 20.556168872312576
+      },
+      {
+        "basis": "robust",
+        "val_macro_f1": 0.7970787759596819,
+        "test_accuracy": 0.8043906810035842,
+        "test_macro_f1": 0.7995839683022807,
+        "macro_f1": 0.7995839683022807,
+        "feature_dim": 4,
+        "max_cond_F": 77.99248061181062
+      }
+    ],
+    "winning_basis": "fractional",
+    "cond_per_class": {
+      "0": 199.57275045568903,
+      "1": 235.3057823411615,
+      "2": 215.4745779056385,
+      "3": 201.81281291319544
+    },
+    "feature_dim": 4,
+    "accuracy": 0.8119175627240144,
+    "macro_f1": 0.8074726434199596
+  },
+  "fixed_stat": {
+    "chosen_stats": [
+      "flatness",
+      "skewness",
+      "entropy",
+      "kurtosis"
+    ],
+    "feature_dim": 4,
+    "accuracy": 0.9600358422939068,
+    "macro_f1": 0.9597360087711125
+  },
+  "position_aware": {
+    "pca_dim": 20,
+    "pca_explained_variance_ratio_sum": 0.22360641471454903,
+    "accuracy": 0.5092293906810036,
+    "macro_f1": 0.49701236756634537
+  },
+  "hybrid": {
+    "feature_dim": 24,
+    "accuracy": 0.9703405017921147,
+    "macro_f1": 0.9702468717882086
+  },
+  "h2": {
+    "macro_f1": {
+      "delta": -0.15226336535115292,
+      "p_value": 0.0,
+      "ci_low": -0.1598111911606952,
+      "ci_high": -0.1448805805491677,
+      "significant": false,
+      "metric": "macro_f1",
+      "R": 1000
+    },
+    "accuracy": {
+      "delta": -0.14811827956989243,
+      "p_value": 0.0,
+      "ci_low": -0.15636200716845872,
+      "ci_high": -0.14004928315412193,
+      "significant": false,
+      "metric": "accuracy",
+      "R": 1000
+    },
+    "verdict": "FAIL",
+    "passed": false
+  },
+  "h4": {
+    "macro_f1": {
+      "delta": 0.4732345042218632,
+      "p_value": 0.0,
+      "ci_low": 0.4654319832507196,
+      "ci_high": 0.4811040143292243,
+      "significant": true,
+      "metric": "macro_f1",
+      "R": 1000
+    },
+    "accuracy": {
+      "delta": 0.46111111111111114,
+      "p_value": 0.0,
+      "ci_low": 0.45098342293906807,
+      "ci_high": 0.4706989247311828,
+      "significant": true,
+      "metric": "accuracy",
+      "R": 1000
+    },
+    "verdict": "PASS",
+    "passed": true
+  },
+  "h4_strict": {
+    "description": "Hybrid (DSGE+fixed-stat+pos) vs strong baseline (fixed-stat+pos)",
+    "baseline_accuracy": 0.9763440860215054,
+    "baseline_macro_f1": 0.9764362340355498,
+    "full_accuracy": 0.9851254480286739,
+    "full_macro_f1": 0.9852319375008527,
+    "macro_f1": {
+      "delta": 0.008795703465302895,
+      "p_value": 0.0,
+      "ci_low": 0.006486916071999219,
+      "ci_high": 0.011072287651068246,
+      "significant": true,
+      "metric": "macro_f1",
+      "R": 1000
+    },
+    "verdict": "PASS",
+    "passed": true
+  }
+}

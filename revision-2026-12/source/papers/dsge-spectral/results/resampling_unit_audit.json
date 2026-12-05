@@ -1,0 +1,314 @@
+{
+  "har": {
+    "dataset": "har",
+    "n_rows": 10299,
+    "n_groups_total": 30,
+    "n_classes": 6,
+    "single_split": {
+      "n_test_rows": 3156,
+      "n_test_groups": 9,
+      "rows_per_group": 350.7,
+      "sqrt_rows_per_group": 18.73,
+      "comparisons": {
+        "C2_vs_LR": {
+          "delta": 0.010337744820877126,
+          "row_level": {
+            "p_value": 0.12,
+            "ci": [
+              -0.003032010143796709,
+              0.02462880718507928
+            ],
+            "ci_width": 0.02766081732887599,
+            "significant": false
+          },
+          "cluster": {
+            "p_value": 0.426,
+            "ci": [
+              -0.013196583355079802,
+              0.03903009543366944
+            ],
+            "ci_width": 0.052226678788749245,
+            "significant": false,
+            "n_groups": 9
+          },
+          "ci_width_ratio_cluster_over_row": 1.8881104693254378,
+          "verdict_flips": false
+        },
+        "C2_vs_QDA": {
+          "delta": 0.0385554496344096,
+          "row_level": {
+            "p_value": 0.0,
+            "ci": [
+              0.02718575640808852,
+              0.05085119518600085
+            ],
+            "ci_width": 0.02366543877791233,
+            "significant": true
+          },
+          "cluster": {
+            "p_value": 0.0,
+            "ci": [
+              0.01574823354232196,
+              0.059798287018639706
+            ],
+            "ci_width": 0.04405005347631775,
+            "significant": true,
+            "n_groups": 9
+          },
+          "ci_width_ratio_cluster_over_row": 1.861366437770467,
+          "verdict_flips": false
+        }
+      }
+    },
+    "repeated_grouped_splits": {
+      "C2_vs_LR": {
+        "mean_delta": 0.009943917227301443,
+        "frac_wins": 0.8,
+        "wilcoxon_p": 0.01806640625,
+        "n_splits": 15,
+        "source": "cv_har.json"
+      },
+      "C2_vs_QDA": {
+        "mean_delta": 0.028407199753832123,
+        "frac_wins": 1.0,
+        "wilcoxon_p": 6.103515625e-05,
+        "n_splits": 15,
+        "source": "cv_har.json"
+      }
+    }
+  },
+  "rf_5g": {
+    "dataset": "rf_5g",
+    "n_rows": 20088,
+    "n_groups_total": 68,
+    "n_classes": 4,
+    "single_split": {
+      "n_test_rows": 5952,
+      "n_test_groups": 20,
+      "rows_per_group": 297.6,
+      "sqrt_rows_per_group": 17.25,
+      "comparisons": {
+        "C2_vs_LR": {
+          "delta": 0.0699930085104633,
+          "row_level": {
+            "p_value": 0.0,
+            "ci": [
+              0.06083222440549829,
+              0.07976072543890278
+            ],
+            "ci_width": 0.018928501033404488,
+            "significant": true
+          },
+          "cluster": {
+            "p_value": 0.0,
+            "ci": [
+              0.05347509951150953,
+              0.09076469269025977
+            ],
+            "ci_width": 0.03728959317875025,
+            "significant": true,
+            "n_groups": 20
+          },
+          "ci_width_ratio_cluster_over_row": 1.9700235699035342,
+          "verdict_flips": false
+        },
+        "C2_vs_QDA": {
+          "delta": 0.09918819167939896,
+          "row_level": {
+            "p_value": 0.0,
+            "ci": [
+              0.08977840058916253,
+              0.10835369843802015
+            ],
+            "ci_width": 0.018575297848857614,
+            "significant": true
+          },
+          "cluster": {
+            "p_value": 0.0,
+            "ci": [
+              0.04668954961361402,
+              0.14245895742235343
+            ],
+            "ci_width": 0.09576940780873941,
+            "significant": true,
+            "n_groups": 20
+          },
+          "ci_width_ratio_cluster_over_row": 5.155740090306507,
+          "verdict_flips": false
+        }
+      }
+    },
+    "repeated_grouped_splits": {
+      "C2_vs_LR": {
+        "mean_delta": 0.09446339220872874,
+        "frac_wins": 1.0,
+        "wilcoxon_p": 6.103515625e-05,
+        "n_splits": 15,
+        "source": "cv_rf_5g.json"
+      },
+      "C2_vs_QDA": {
+        "mean_delta": 0.1219831997836331,
+        "frac_wins": 1.0,
+        "wilcoxon_p": 6.103515625e-05,
+        "n_splits": 15,
+        "source": "cv_rf_5g.json"
+      }
+    }
+  },
+  "cwru10": {
+    "dataset": "cwru10",
+    "n_rows": 40644,
+    "n_groups_total": 3387,
+    "n_classes": 10,
+    "single_split": {
+      "n_test_rows": 12192,
+      "n_test_groups": 1016,
+      "rows_per_group": 12.0,
+      "sqrt_rows_per_group": 3.46,
+      "comparisons": {
+        "C2_vs_LR": {
+          "delta": 0.01551567574082302,
+          "row_level": {
+            "p_value": 0.0,
+            "ci": [
+              0.009055323422395812,
+              0.022049311730920243
+            ],
+            "ci_width": 0.012993988308524431,
+            "significant": true
+          },
+          "cluster": {
+            "p_value": 0.0,
+            "ci": [
+              0.008679995973673948,
+              0.021886591517230512
+            ],
+            "ci_width": 0.013206595543556564,
+            "significant": true,
+            "n_groups": 1016
+          },
+          "ci_width_ratio_cluster_over_row": 1.0163619690878631,
+          "verdict_flips": false
+        },
+        "C2_vs_QDA": {
+          "delta": 0.016853981729608503,
+          "row_level": {
+            "p_value": 0.0,
+            "ci": [
+              0.011506832006487732,
+              0.021966424298130175
+            ],
+            "ci_width": 0.010459592291642443,
+            "significant": true
+          },
+          "cluster": {
+            "p_value": 0.0,
+            "ci": [
+              0.011326719372222852,
+              0.02246218620525192
+            ],
+            "ci_width": 0.01113546683302907,
+            "significant": true,
+            "n_groups": 1016
+          },
+          "ci_width_ratio_cluster_over_row": 1.0646176755786811,
+          "verdict_flips": false
+        }
+      }
+    },
+    "repeated_grouped_splits": {
+      "C2_vs_LR": {
+        "mean_delta": 0.019050911083736917,
+        "frac_wins": 1.0,
+        "wilcoxon_p": 6.103515625e-05,
+        "n_splits": 15,
+        "source": "cv_cwru.json"
+      },
+      "C2_vs_QDA": {
+        "mean_delta": 0.020337788217178028,
+        "frac_wins": 1.0,
+        "wilcoxon_p": 6.103515625e-05,
+        "n_splits": 15,
+        "source": "cv_cwru.json"
+      }
+    }
+  },
+  "rf_2g": {
+    "dataset": "rf_2g",
+    "n_rows": 55242,
+    "n_groups_total": 187,
+    "n_classes": 11,
+    "single_split": {
+      "n_test_rows": 16120,
+      "n_test_groups": 56,
+      "rows_per_group": 287.9,
+      "sqrt_rows_per_group": 16.97,
+      "comparisons": {
+        "C2_vs_LR": {
+          "delta": 0.08204644920825599,
+          "row_level": {
+            "p_value": 0.0,
+            "ci": [
+              0.07542852842430539,
+              0.08933826744962657
+            ],
+            "ci_width": 0.01390973902532118,
+            "significant": true
+          },
+          "cluster": {
+            "p_value": 0.0,
+            "ci": [
+              0.05178509697882931,
+              0.11207077167851522
+            ],
+            "ci_width": 0.060285674699685904,
+            "significant": true,
+            "n_groups": 56
+          },
+          "ci_width_ratio_cluster_over_row": 4.33406224156631,
+          "verdict_flips": false
+        },
+        "C2_vs_QDA": {
+          "delta": 0.07537670618264447,
+          "row_level": {
+            "p_value": 0.0,
+            "ci": [
+              0.0693135664589489,
+              0.08186259435629717
+            ],
+            "ci_width": 0.01254902789734827,
+            "significant": true
+          },
+          "cluster": {
+            "p_value": 0.0,
+            "ci": [
+              0.03795129483656166,
+              0.10782854507565297
+            ],
+            "ci_width": 0.0698772502390913,
+            "significant": true,
+            "n_groups": 56
+          },
+          "ci_width_ratio_cluster_over_row": 5.568339700149766,
+          "verdict_flips": false
+        }
+      }
+    },
+    "repeated_grouped_splits": {
+      "C2_vs_LR": {
+        "mean_delta": 0.08115454026181698,
+        "frac_wins": 1.0,
+        "wilcoxon_p": 6.103515625e-05,
+        "n_splits": 15,
+        "source": "cv_rf_2g.json"
+      },
+      "C2_vs_QDA": {
+        "mean_delta": 0.07708412817367363,
+        "frac_wins": 1.0,
+        "wilcoxon_p": 6.103515625e-05,
+        "n_splits": 15,
+        "source": "cv_rf_2g.json"
+      }
+    }
+  }
+}
